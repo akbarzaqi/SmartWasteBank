@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+
+    <item
+        android:title="Home"
+        android:id="@+id/home"
+        android:icon="@drawable/baseline_home_24"
+        />
+    <item
+        android:title="Setor"
+        android:id="@+id/setor"
+        android:icon="@drawable/baseline_library_add_24"
+        />
+    <item
+        android:title="Riwayat"
+        android:id="@+id/riwayat"
+        android:icon="@drawable/baseline_access_time_24"/>
+    <item
+        android:title="Profile"
+        android:id="@+id/profile"
+        android:icon="@drawable/outline_account_circle_24"
+        />
+</menu>
